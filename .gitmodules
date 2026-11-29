@@ -1,0 +1,3 @@
+[submodule "engine/Weft"]
+	path = engine/Weft
+	url = https://github.com/Weft-Rust/Weft.git
