@@ -1,0 +1,9 @@
+[package]
+name = "voxel-rust"
+version = "0.1.0"
+edition = "2021"
+description = "A first-person voxel sandbox written in Rust"
+license = "MIT"
+
+[dependencies]
+macroquad = "0.4.16"
