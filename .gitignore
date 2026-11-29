@@ -1,2 +1,7 @@
-/target
-/world_save.txt
+# Rust build output from the Weft submodule and any local tools
+**/target/
+**/dist/
+
+# Game runtime files
+world_save.txt
+engine/Weft/run/
