@@ -56,9 +56,9 @@ impl World {
                     for y in (g + 1)..=(g + 4) {
                         w.blocks.insert((x, y, z), WOOD);
                     }
-                    for dx in -2..=2 {
-                        for dz in -2..=2 {
-                            for dy in 2..=5 {
+                    for dx in -2_i32..=2 {
+                        for dz in -2_i32..=2 {
+                            for dy in 2_i32..=5 {
                                 if dx.abs() + dz.abs() + (dy - 3).abs() <= 4 {
                                     w.blocks.entry((x + dx, g + dy, z + dz)).or_insert(LEAVES);
                                 }
